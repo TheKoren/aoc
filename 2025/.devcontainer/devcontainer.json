@@ -1,0 +1,39 @@
+{
+    "name": "CPP SDE",
+        "build": {
+        "dockerfile": "Dockerfile",
+        "context": "..",
+        "args": {
+            "RENODE_VERSION": "1.15.3",
+            "USERNAME": "dev",
+            "UID": "1000",
+            "GID": "1000"
+        }
+    },
+    "runArgs": [
+        "--network",
+        "host"
+    ],
+    "remoteEnv": {
+        "CONTAINER_FLAVOR": "cpp",
+        "DISPLAY": "${localEnv:DISPLAY}"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "eamodio.gitlens",
+                "editorconfig.editorconfig",
+                "esbenp.prettier-vscode",
+                "llvm-vs-code-extensions.vscode-clangd",
+                "ms-azuretools.vscode-docker",
+                "ms-vscode-remote.remote-containers",
+                "ms-vscode-remote.vscode-remote-extensionpack",
+                "ms-vscode.cpptools-themes",
+                "twxs.cmake"
+            ],
+            "settings": {
+                "C_Cpp_intelliSenseEngine": "enabled"
+            }
+        }
+    }
+}
