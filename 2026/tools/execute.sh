@@ -14,6 +14,7 @@ rm -rf ../build/
 cmake -G Ninja \
     -S "${PROJECT_DIR}" \
     -B "${BUILD_DIR}" \
+    -DCMAKE_BUILD_TYPE="${1:-Debug}"
 
 cmake --build "${BUILD_DIR}"
 

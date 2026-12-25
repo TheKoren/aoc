@@ -4,4 +4,7 @@ add_executable(${PROJECT_NAME}
     Day0.cpp
     Day1.cpp
     Day2.cpp
+    Day3.cpp
 )
+
+target_link_libraries(${PROJECT_NAME} PRIVATE compiler_flags)
