@@ -32,7 +32,12 @@
                 "twxs.cmake"
             ],
             "settings": {
-                "C_Cpp_intelliSenseEngine": "enabled"
+                "C_Cpp_intelliSenseEngine": "enabled",
+                "[cpp][c]": {
+                    "editor.formatOnSave": true,
+                    "editor.formatOnSaveMode": "file",
+                    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+                }
             }
         }
     }
