@@ -3,4 +3,5 @@ add_executable(${PROJECT_NAME}
     Solution.cpp
     Day0.cpp
     Day1.cpp
+    Day2.cpp
 )
